@@ -1,0 +1,236 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    background: #f0f2f5;
+    color: #333;
+    min-height: 100vh;
+}
+
+.page {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 100vh;
+}
+
+.form-panel {
+    width: 360px;
+    min-width: 360px;
+    background: #ffffff;
+    padding: 36px 28px;
+    border-right: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.form-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.form-icon { font-size: 22px; }
+
+.form-title h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 13px;
+}
+.alert.success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.alert.error   { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    font-size: 13px;
+    font-family: inherit;
+    color: #333;
+    background: #fff;
+    outline: none;
+    transition: border-color .18s, box-shadow .18s;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,.1);
+}
+
+.field input::placeholder { color: #bbb; }
+
+/* Buttons */
+.form-btns {
+    display: flex;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.btn-main {
+    flex: 1;
+    padding: 11px;
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background .18s;
+}
+.btn-main:hover { background: #2563eb; }
+
+.btn-cancel {
+    padding: 11px 16px;
+    background: #f0f0f0;
+    color: #555;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    font-size: 13px;
+    font-family: inherit;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    transition: background .18s;
+}
+.btn-cancel:hover { background: #e0e0e0; }
+
+.table-panel {
+    flex: 1;
+    padding: 36px 32px;
+    overflow-x: auto;
+    background: #f0f2f5;
+}
+
+.table-panel h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 6px rgba(0,0,0,.07);
+}
+
+thead tr {
+    background: #fff;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+thead th {
+    padding: 13px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    white-space: nowrap;
+}
+
+tbody tr {
+    border-bottom: 1px solid #f5f5f5;
+    transition: background .12s;
+}
+tbody tr:last-child { border-bottom: none; }
+tbody tr:hover { background: #fafbff; }
+
+td {
+    padding: 13px 16px;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+.td-name .name {
+    font-weight: 700;
+    font-size: 13px;
+    color: #1a1a2e;
+    text-transform: uppercase;
+}
+.td-name .email {
+    font-size: 12px;
+    color: #999;
+    margin-top: 2px;
+}
+
+.course-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #3b82f6;
+    color: #fff;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.td-date {
+    font-size: 12px;
+    color: #888;
+    white-space: nowrap;
+}
+
+.empty {
+    text-align: center;
+    padding: 40px;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.act-edit {
+    color: #3b82f6;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-right: 10px;
+}
+.act-edit:hover { text-decoration: underline; }
+
+.act-delete {
+    color: #ef4444;
+    font-size: 13px;
+    font-weight: 500;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
+}
+.act-delete:hover { text-decoration: underline; }
